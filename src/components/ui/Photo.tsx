@@ -5,8 +5,9 @@ import local from "@/data/local-photos.json";
 
 export type PhotoId = keyof typeof photos;
 const WIDTHS = [640, 1200, 2000];
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const url = (id: PhotoId, w: number) =>
-  (local as string[]).includes(id) ? `/photos/${id}-${w}.jpg` : `${photos[id].src}?auto=format&fit=max&q=72&w=${w}`;
+  (local as string[]).includes(id) ? `${BASE}/photos/${id}-${w}.jpg` : `${photos[id].src}?auto=format&fit=max&q=72&w=${w}`;
 
 /** Responsive, lazy photograph. Falls back to a warm tonal field (with a caption) if it cannot load. */
 export default function Photo({ id, sizes = "100vw", className = "", imgClassName = "" }: {
