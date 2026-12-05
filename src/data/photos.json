@@ -1,0 +1,104 @@
+{
+  "intro": {
+    "src": "https://images.unsplash.com/photo-1518057111178-44a106bad636",
+    "credit": "Clay Banks",
+    "page": "https://unsplash.com/photos/person-holding-white-ceramic-cup-with-hot-coffee-_wkd7XBRfU4",
+    "alt": "Hands holding a white ceramic cup of hot coffee"
+  },
+  "blendMorning": {
+    "src": "https://images.unsplash.com/photo-1685798830559-c116586a0d33",
+    "credit": "Beau Carpenter",
+    "page": "https://unsplash.com/photos/a-bag-of-coffee-sitting-on-top-of-a-wooden-table-hvkssBsGv2I",
+    "alt": "A bag of coffee on a wooden table"
+  },
+  "blendMidnight": {
+    "src": "https://images.unsplash.com/photo-1695245503558-5cdb37f49092",
+    "credit": "With Mahdy",
+    "page": "https://unsplash.com/photos/a-brown-paper-bag-sitting-on-top-of-a-white-table-wizWrRZJXSg",
+    "alt": "A brown paper coffee bag on a table"
+  },
+  "blendGolden": {
+    "src": "https://images.unsplash.com/photo-1605711599412-775918dbe770",
+    "credit": "Madalyn Cox",
+    "page": "https://unsplash.com/photos/white-plastic-pack-on-brown-wooden-table-OnvwNl5iRcY",
+    "alt": "A white coffee pouch on a wooden table"
+  },
+  "plantation": {
+    "src": "https://images.unsplash.com/photo-1762686852371-763b689910b2",
+    "credit": "PROJETO CAFÉ GATO-MOURISCO",
+    "page": "https://unsplash.com/photos/rows-of-coffee-plants-on-a-hillside-with-mountains-N_1lnzUYuAs",
+    "alt": "Rows of coffee plants on a hillside with mountains"
+  },
+  "cherries": {
+    "src": "https://images.unsplash.com/photo-1586095516671-d085ff58cdd4",
+    "credit": "Eduardo Gorghetto",
+    "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-vJ3KldG86Eo",
+    "alt": "Ripe red coffee cherries among green leaves"
+  },
+  "harvest": {
+    "src": "https://images.unsplash.com/photo-1764232891094-a4a3e8c517e3",
+    "credit": "The Manh",
+    "page": "https://unsplash.com/photos/hands-harvesting-ripe-coffee-cherries-from-branches-qlT4S7j_reg",
+    "alt": "Hands harvesting ripe coffee cherries"
+  },
+  "beans": {
+    "src": "https://images.unsplash.com/photo-1783926014847-748a8074eb38",
+    "credit": "Mona Jain",
+    "page": "https://unsplash.com/photos/a-full-frame-of-dark-roasted-coffee-beans-GDmiFs9lfrQ",
+    "alt": "A full frame of dark roasted coffee beans"
+  },
+  "roasting": {
+    "src": "https://images.unsplash.com/photo-1773118360501-00f979fd9322",
+    "credit": "Ichsan Chairul",
+    "page": "https://unsplash.com/photos/freshly-roasted-coffee-beans-in-a-roaster-machine-iwcZmTKFo0w",
+    "alt": "Freshly roasted beans in a roasting machine"
+  },
+  "ritualMorning": {
+    "src": "https://images.unsplash.com/photo-1771736385651-c071580a9d78",
+    "credit": "Charmil Gandhi",
+    "page": "https://unsplash.com/photos/steaming-cup-of-coffee-on-a-wooden-table-MK60jE_6zXU",
+    "alt": "A steaming cup of coffee on a wooden table"
+  },
+  "ritualAfternoon": {
+    "src": "https://images.unsplash.com/photo-1781460877110-6988cbaf0eb0",
+    "credit": "Barney Goodman",
+    "page": "https://unsplash.com/photos/a-steaming-mug-on-a-sunlit-wooden-surface-Di2oDZKW2es",
+    "alt": "A steaming mug on a sunlit wooden surface"
+  },
+  "ritualMidnight": {
+    "src": "https://images.unsplash.com/photo-1780398645489-85968d809196",
+    "credit": "Vova Drozdey",
+    "page": "https://unsplash.com/photos/dark-cafe-interior-with-a-counter-table-and-chairs-oCUAaEGJIos",
+    "alt": "A dark café interior with a counter and chairs"
+  },
+  "pourOver": {
+    "src": "https://images.unsplash.com/photo-1759259639356-7c6e74eed1ec",
+    "credit": "Nadia Valko",
+    "page": "https://unsplash.com/photos/pouring-hot-water-over-coffee-grounds-in-a-pour-over-brewer-F0XGFD9Z1Uk",
+    "alt": "Hot water poured over grounds in a pour-over brewer"
+  },
+  "frenchPress": {
+    "src": "https://images.unsplash.com/photo-1708127368781-cd5f069a90a5",
+    "credit": "Hrushi Chavhan",
+    "page": "https://unsplash.com/photos/a-french-press-coffee-maker-on-a-wooden-table-U8Kq-UbCkOY",
+    "alt": "A French press on a wooden table"
+  },
+  "espresso": {
+    "src": "https://images.unsplash.com/photo-1609050471053-8636409f9f5b",
+    "credit": "Nathan Dumlao",
+    "page": "https://unsplash.com/photos/espresso-pouring-from-portafilter-So7cyDtlmls",
+    "alt": "Espresso pouring from a portafilter into a white cup"
+  },
+  "story": {
+    "src": "https://images.unsplash.com/photo-1442512595331-e89e73853f31",
+    "credit": "Karl Fredrickson",
+    "page": "https://unsplash.com/photos/person-filling-glass-container-TYIzeCiZ_60",
+    "alt": "A person pouring a slow brew into a glass vessel"
+  },
+  "finale": {
+    "src": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf",
+    "credit": "Nathan Dumlao",
+    "page": "https://unsplash.com/photos/coffee-beans-beside-coffee-powder-on-brown-wooden-board-KixfBEdyp64",
+    "alt": "Coffee beans and ground coffee on a wooden board"
+  }
+}
